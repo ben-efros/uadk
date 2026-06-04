@@ -95,7 +95,7 @@ int drv_open(struct wd_queue *q)
 {
 	struct q_info *qinfo = q->qinfo;
 	__u32 type_size = MAX_HW_TYPE;
-	char *type;
+	const char *type;
 	__u32 i;
 
 	/* try to find another device if the user driver is not available */

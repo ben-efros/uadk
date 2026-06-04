@@ -696,8 +696,8 @@ static int get_dev_alg_name(const char *d_name, char *dev_alg_name, size_t sz)
 
 static bool dev_has_alg(const char *dev_alg_name, const char *alg_name)
 {
-	char *str_end;
-	char *str;
+	const char *str_end;
+	const char *str;
 
 	str = strstr(dev_alg_name, alg_name);
 	if (!str)
